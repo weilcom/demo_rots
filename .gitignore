@@ -1,0 +1,32 @@
+# Claude AI
+.claude/
+
+# Keil MDK
+*.uvguix.*
+*.scvd
+*.crf
+*.d
+*.o
+*.axf
+*.elf
+*.hex
+*.bin
+*.htm
+*.dep
+*.lnp
+*.lst
+*.iex
+*.map
+*.tra
+*.download_log
+JLinkLog.txt
+JLink*
+*.DebugConfig
+
+# VS Code
+.vscode/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
